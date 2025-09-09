@@ -1,0 +1,18 @@
+//q16Write a program to input three numbers and find the largest among them using if–else.
+#include <stdio.h>
+#include <math.h>
+int main(){
+    int x, y, z;
+    printf("Enter three natural numbers : \n");
+    scanf("%d %d %d", &x, &y, &z);
+    if (x >= y && y >= z) {
+        printf("%d is the largest among y,z",x);
+    }
+    if (y >=z && y >= x) {
+        printf("%d is the largest among x,z",y);
+    }
+    else {
+    printf("%d is the largest among x,y",z);
+    }
+    return 0;
+}
